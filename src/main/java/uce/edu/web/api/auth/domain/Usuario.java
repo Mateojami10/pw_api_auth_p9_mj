@@ -19,5 +19,7 @@ public class Usuario extends PanacheEntityBase {
     public String nombre;
     public String password;
     public String rol; //rol del usuario, por ejemplo: "admin", "user"
+    public String token;
 
 }
+
